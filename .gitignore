@@ -1,0 +1,17 @@
+# DB connection / secret files
+functions.php
+
+# env
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# node / php
+node_modules/
+vendor/
+
+# IDE
+.vscode/
+.idea/
